@@ -78,6 +78,16 @@
       "note": "None",
       "date_added": "2026-12-28",
       "approved_by": ""
+    },
+    {
+      "sha256": "2233896ad698335c8e2e49bc048a09bbab33ac38ba2ccb7a99cbb595518967c1",
+      "surtr_version": "0.1.3",
+      "nickname": "luisete2105",
+      "name": "0.1.3 luisete+ztrixs",
+      "note": "Vanilla 0.1.3 but with Luisete and Ztrixs gsc config files.",
+      "repo_url": "https://github.com/Luisete2105/Bo3-Surtr/tree/0.1.3_luisete_ztrix",
+      "date_added": "2026-12-28",
+      "approved_by": ""
     }
   ]
 }
