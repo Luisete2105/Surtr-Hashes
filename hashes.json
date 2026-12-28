@@ -41,7 +41,6 @@
       "date_added": "2026-10-16",
       "approved_by": ""
     },
-
     {
       "sha256": "f668c85598bc021d33a7816746c342330cab3ecd48adf41b4866e65716fda0c0",
       "surtr_version": "0.1.2",
@@ -60,6 +59,24 @@
       "note": "None",
       "repo_url": "https://github.com/Luisete2105/Bo3-Surtr",
       "date_added": "2026-10-17",
+      "approved_by": ""
+    },
+    {
+      "sha256": "6c5521074a8c8feb8194f828fda687ea87b73c67132b8ac805082630fab66710",
+      "surtr_version": "0.1.3",
+      "nickname": "luisete2105",
+      "name": "vanilla",
+      "note": "None",
+      "date_added": "2026-12-28",
+      "approved_by": ""
+    },
+    {
+      "sha256": "e37ae7b887a260f56a12a010022c72f36f4ea400ab3cdd2f207208762ee0ca2e",
+      "surtr_version": "0.1.3",
+      "nickname": "luisete2105",
+      "name": "vanilla getkey",
+      "note": "None",
+      "date_added": "2026-12-28",
       "approved_by": ""
     }
   ]
